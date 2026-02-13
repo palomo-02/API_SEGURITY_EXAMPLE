@@ -18,4 +18,7 @@ public class AuthorizationController {
     	logger.info("## AuthorizationController :: sayHello" );
         return ResponseEntity.ok("Here is your resource");
     }
+    
+    
+    
 }
